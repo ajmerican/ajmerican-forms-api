@@ -1,0 +1,1 @@
+Set SENDGRID_API_KEY, TO_EMAIL=info@ajmerican.com, FROM_EMAIL=no-reply@ajmerican.com. Deploy on Render. Generated 2025-08-12.
